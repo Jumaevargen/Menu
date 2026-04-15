@@ -1,0 +1,326 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+main,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  font-size: 100%;
+  vertical-align: baseline;
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+main,
+menu,
+nav,
+section {
+  display: block;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+  content: '';
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  font-family: sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+  container-type: inline-size;
+}
+
+#header {
+  padding: 20px 0;
+  background: white;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  img {
+    cursor: pointer;
+  }
+  nav {
+    ul {
+      display: flex;
+      align-items: center;
+      gap: 70px;
+      li {
+        font-family: 'Bebas Neue', sans-serif;
+        font-weight: 500;
+        font-size: 27px;
+      }
+      li:active {
+        color: #bd1d1d;
+      }
+    }
+  }
+}
+
+#mainContent {
+  padding: 20px 0;
+  background: #95b9c9;
+  height: 100vh;
+}
+
+.mainContent {
+  h1 {
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-weight: 500;
+    font-size: 32px;
+    color: #000;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+}
+
+.main-data {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  input {
+    font-family: 'Roboto Condensed', sans-serif;
+    width: 400px;
+    height: 50px;
+    font-weight: 500;
+    font-size: 22px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #d9d9d9;
+    color: #000;
+  }
+
+  button {
+    font-family: 'Roboto Condensed', sans-serif;
+    font-weight: 500;
+    font-size: 36px;
+    padding: 6px 40px;
+    border: none;
+    border-radius: 10px;
+    background: #ddaa27;
+    color: white;
+    margin-top: 20px;
+  }
+}
+
+#main {
+  padding: 30px 0;
+  background: #95b9c9;
+  height: 100%;
+}
+
+.main {
+  h1 {
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-weight: 500;
+    font-size: 32px;
+    color: #000;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+}
+
+.main-cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.card {
+  background: #d9d9d9;
+  padding: 10px;
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  flex-direction: column;
+  width: 340px;
+  height: 280px;
+  border-radius: 10px;
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    color: #000;
+    font-size: 24px;
+  }
+  p {
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    color: #000;
+  }
+  button {
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    padding: 5px 35px;
+    background: #ddaa27;
+    color: white;
+    border: none;
+    border-radius: 10px;
+  }
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 120px;
+}
